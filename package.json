@@ -1,0 +1,13 @@
+{
+  "name": "driftwood-app",
+  "version": "0.4.2",
+  "private": true,
+  "description": "Fictional demo repo for screen-recording purposes only.",
+  "scripts": {
+    "dev": "echo 'stub: local dev server'",
+    "test": "echo 'stub: test runner'"
+  },
+  "dependencies": {
+    "react": "^18.2.0"
+  }
+}
